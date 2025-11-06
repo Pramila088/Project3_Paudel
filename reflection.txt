@@ -1,0 +1,10 @@
+For this assignment, I analyzed the original form and made several important changes to improve both validation and security. The most significant change was updating the form method from "DELETE" to "POST", which ensures that the browser can correctly process form submissions. I also corrected input types for each field: the username is now a text field, the age is a number field with min and max constraints, the email field uses type="email" for proper validation, and the password field is now visible and functional using type="password".
+
+I applied the required attribute to all fields to ensure users cannot submit incomplete information. Additional constraints, such as maxlength for username, email, and message, and min/max for age, were added to prevent invalid data from being submitted. The message field includes a JavaScript script that limits input to 10 words, addressing the assignment requirement without using external libraries. Placeholders and autocomplete were added to improve the user experience.
+
+One key security issue addressed was the hidden password field in the original form. By making it visible and functional with proper input type and required validation, I prevented potential user confusion and ensured that sensitive data is handled correctly. The use of proper input types and validation also helps reduce the risk of invalid or malicious input reaching the server.
+
+In a live production environment, I would implement additional server-side validation and encryption for sensitive data, as client-side validation alone is not enough to fully secure user information.
+✍️ Ethical Integrity Declaration:
+I, Pramila Paudel, affirm that all work submitted in this case study is my own. I have not used AI tools, AI-generated text, or AI-based writing assistants (such as ChatGPT, Gemini, Grammarly AI, etc.) in the creation of this assignment. I understand that using AI tools for this project violates the spirit of ethical learning and may result in academic consequences.
+Signed: __Pramila Paudel____________________ Date: ___11/5/2025____________
